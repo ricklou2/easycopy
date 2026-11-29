@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Copier" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/copier_green</item>
+        <item name="colorPrimaryDark">@color/copier_green</item>
+        <item name="colorAccent">@color/copier_green</item>
+        <!-- 低版本状态栏直接染绿；Android 15+ 强制边缘到边缘时状态栏透明，由绿色头部垫底 -->
+        <item name="android:statusBarColor">@color/copier_green</item>
+    </style>
+</resources>

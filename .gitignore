@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+.DS_Store
+.tooling/
+
+# Ignore build-output APKs, but keep the published artifacts in bins/
+*.apk
+!bins/
+!bins/**

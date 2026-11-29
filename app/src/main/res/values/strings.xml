@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">复制器</string>
+    <string name="main_subtitle">屏幕文字一键复制</string>
+
+    <string name="accessibility_service_label">复制器（屏幕文字复制）</string>
+    <string name="accessibility_service_description">复制器通过无障碍能力读取当前屏幕上的文字。开启后，点击复制器的常驻通知即可捕获屏幕文字，并通过悬浮方块一键复制。复制器不会读取、保存或上传你的任何个人内容，所有文字仅在本机用于复制。</string>
+
+    <string name="notification_channel_name">复制器服务</string>
+    <string name="notification_title">复制器</string>
+    <string name="notification_text">点击捕获当前屏幕文字，用悬浮方块复制</string>
+
+    <string name="main_hint">开启全部权限后，点击常驻通知即可捕获当前屏幕文字；悬浮方块会盖住每一块文字，点方块即可复制对应内容，点右上角 × 关闭悬浮窗（通知会保留，可继续下一次复制）。</string>
+
+    <string name="status_enabled">已开启</string>
+    <string name="status_disabled">未开启</string>
+    <string name="btn_open">去开启</string>
+    <string name="btn_refresh">重新检查</string>
+
+    <string name="label_accessibility">无障碍服务</string>
+    <string name="label_notification">通知权限</string>
+    <string name="label_overlay">悬浮窗权限</string>
+</resources>
